@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+:root,
+[data-sensory-theme="default-calm"] {
+  --bg-surface: #FAF9F6;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F2F0EA;
+  --border-subtle: #DDD9CE;
+  --text-primary: #18181B;
+  --text-muted: #52525B;
+  --accent: #1E40AF;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: #DBEAFE;
+  --callout-bg: #EFF6FF;
+  --callout-border: #93C5FD;
+  --highlight-word: #FEF08A;
+  --highlight-word-text: #18181B;
+}
+
+[data-sensory-theme="dyslexia-relief"] {
+  --bg-surface: #F5EEDB;
+  --bg-card: #FBF7EC;
+  --bg-subtle: #EDE3C8;
+  --border-subtle: #D8CCA8;
+  --text-primary: #1C1917;
+  --text-muted: #44403C;
+  --accent: #0F5132;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: #D1E7DD;
+  --callout-bg: #EDF5EE;
+  --callout-border: #75B798;
+  --highlight-word: #FDE68A;
+  --highlight-word-text: #1C1917;
+}
+
+[data-sensory-theme="adhd-focus"] {
+  --bg-surface: #EDF2EE;
+  --bg-card: #F7FAF8;
+  --bg-subtle: #E1EAE3;
+  --border-subtle: #C2D4C6;
+  --text-primary: #14221B;
+  --text-muted: #3F5247;
+  --accent: #166534;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: #DCFCE7;
+  --callout-bg: #ECFDF5;
+  --callout-border: #6EE7B7;
+  --highlight-word: #FDE047;
+  --highlight-word-text: #14221B;
+}
+
+[data-sensory-theme="autism-literal"] {
+  --bg-surface: #F1F5F9;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #E2E8F0;
+  --border-subtle: #CBD5E1;
+  --text-primary: #0F172A;
+  --text-muted: #334155;
+  --accent: #0369A1;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: #E0F2FE;
+  --callout-bg: #F0F9FF;
+  --callout-border: #7DD3FC;
+  --highlight-word: #FEF08A;
+  --highlight-word-text: #0F172A;
+}
+
+[data-sensory-theme="low-stim-dark"] {
+  --bg-surface: #18191B;
+  --bg-card: #222427;
+  --bg-subtle: #2C2F33;
+  --border-subtle: #3B3F45;
+  --text-primary: #E6E4DF;
+  --text-muted: #A1A1AA;
+  --accent: #93C5FD;
+  --accent-contrast: #14181F;
+  --accent-soft: #1E3A5F;
+  --callout-bg: #1E2530;
+  --callout-border: #60A5FA;
+  --highlight-word: #854D0E;
+  --highlight-word-text: #FEF9C3;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sensory-transition {
+    transition:
+      background-color 180ms ease,
+      color 180ms ease,
+      border-color 180ms ease,
+      box-shadow 180ms ease,
+      opacity 180ms ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sensory-transition {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  [data-sensory-theme] {
+    background: #FFFFFF !important;
+    color: #18181B !important;
+  }
+
+  article,
+  section {
+    break-inside: avoid;
+    border-color: #CBD5E1 !important;
+    background: #FFFFFF !important;
+  }
+}

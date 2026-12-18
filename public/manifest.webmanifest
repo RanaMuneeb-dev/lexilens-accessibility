@@ -1,0 +1,17 @@
+{
+  "name": "LexiLens — Neuro-Inclusive Reading Studio",
+  "short_name": "LexiLens",
+  "description": "Zero-backend, local-first reading studio for Dyslexia, ADHD, and Autism.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#1E40AF",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
